@@ -22,9 +22,10 @@
 
 ## SEO Metadata
 
-- **SEO Title**: PS Germany Market Entry: BVL Notification & Import Guide
-- **Meta Description**: Sell a phosphatidylserine supplement in Germany — BVL pre-market notification, German-language labeling, EU novel food status and the import path.
-- **URL Slug**: /resources/phosphatidylserine-germany-market-entry-import/
+- SEO Title: PS Germany Market Entry: BVL Notification & Import Guide
+- H1: Phosphatidylserine Germany Market Entry: An Importer's Guide to BVL Notification, Labeling and Import
+- Meta Description: Sell a phosphatidylserine supplement in Germany — BVL pre-market notification, German-language labeling, EU novel food status and the import path.
+- URL Slug: /resources/phosphatidylserine-germany-market-entry-import/
 
 ## Outline
 
