@@ -26,14 +26,6 @@ export const trustDocumentReview = {
       text: "The supplied licence item details include phosphatidylserine under other foods and show validity through Dec 9, 2030.",
     },
     {
-      title: "U.S. Food Facility Registration Record",
-      image: "/assets/images/doc-fda-registration-2025.webp",
-      status: "renewal-due-soon",
-      public: true,
-      validThrough: "2026-12-31",
-      text: "Registration record for the 2025-2026 cycle (registrar Santec Chemicals Corp; registration no. 11186090682) with an expiration date of Dec 31, 2026. FDA does not issue or endorse third-party registration certificates. The registrant has authorized website display of this record copy through the stated validity date.",
-    },
-    {
       title: "Kosher Certificate",
       image: "/assets/images/doc-kosher-certificate.webp",
       status: "valid",
